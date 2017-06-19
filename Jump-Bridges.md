@@ -17,17 +17,11 @@ All entries up until the marker in the file  `---HOSTILE---` will be tagged as f
 so for example
 
 `        # friendly go here
-
         C2X-M5 1-1 <-> TVN-FM 1-1
-
         ---HOSTILE---
-
         # Delve - Goons
-
         T8T-RA 2-1 <-> 9CG6-H 10-3
-
         A-BO4V 4-1 <-> QX-LIJ 3-1
-
         ....`
 
 
