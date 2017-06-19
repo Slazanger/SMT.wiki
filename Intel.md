@@ -2,10 +2,9 @@ Contained within the data is a file called IntelChannels.txt which contains a li
 
 _IntelChannels.txt_
 
-`SlazIntel
+`SlazIntel`
+`HaulerChannel`
 
-HaulerChannel
-`
 
 
 Which when you report intel it will scan and match to any contained channels
