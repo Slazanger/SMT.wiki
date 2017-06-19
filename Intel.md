@@ -2,8 +2,9 @@ Contained within the data is a file called IntelChannels.txt which contains a li
 
 _IntelChannels.txt_
 
-`SlazIntel`
-`HaulerChannel`
+`SlazIntel
+
+HaulerChannel`
 
 
 
