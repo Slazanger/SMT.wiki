@@ -1,7 +1,9 @@
 Contained within the data is a file called IntelChannels.txt which contains a list of chat channels to monitor for example 
 
 _IntelChannels.txt_
+
 `SlazIntel
+
 HaulerChannel
 `
 
