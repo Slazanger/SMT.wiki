@@ -3,3 +3,5 @@
 As show above the map can display (in the form of the circles above) the following data live from EVE and can be enabled in the map config
 
 ![Controls](http://i.imgur.com/7VGtGfl.png)
+
+**ESI Scale** : Depending on how busy a system is in eve you may want to adjust the scale as you can have certain systems with lots of activity eg : ![too many kills](http://imgur.com/tlus2H9)
