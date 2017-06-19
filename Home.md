@@ -6,4 +6,4 @@ The following features are currently supported:
 * [Intel Channels / Data Overlay](Intel)
 * [Jump Bridges](Jump-Bridges)
 * [Map Colours](Map-Colours)
-* Character Tracking
+* [Character Tracking](Character-Tracking)
