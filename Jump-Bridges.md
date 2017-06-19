@@ -35,3 +35,4 @@ Will result in Delve looking like this
 ![hostile delve](http://i.imgur.com/OD1yvh7.png)
 
 
+Both the hostile and friendly jump bridges can be toggled on/off in the map controls
