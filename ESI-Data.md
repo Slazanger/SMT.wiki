@@ -4,4 +4,4 @@ As show above the map can display (in the form of the circles above) the followi
 
 ![Controls](http://i.imgur.com/7VGtGfl.png)
 
-**ESI Scale** : Depending on how busy a system is in eve you may want to adjust the scale as you can have certain systems with lots of activity eg : ![too many kills](http://imgur.com/tlus2H9)
+**ESI Scale** : Depending on how busy a system is in eve you may want to adjust the scale as you can have certain systems with lots of activity eg : ![too many kills](http://i.imgur.com/tlus2H9.png)
