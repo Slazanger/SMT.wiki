@@ -13,6 +13,6 @@ Which when you report intel it will scan and match to any contained channels
 And display a warning circle on the map which will shrink over time
 ![Overlay](http://i.imgur.com/wHPWxFj.png)
 
-And also display the raw intel in the intel panel
+And also display the raw intel in the intel panel (note : Time is displayed in your local time, not eve time)
 
 ![raw intel](http://i.imgur.com/DrmZf4N.png)
